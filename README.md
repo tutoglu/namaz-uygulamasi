@@ -1,4 +1,4 @@
-# Namaz vakti uygulaması
+# Minhac
 
 Uygulamanın gizlilik ve destek sayfaları.
 
